@@ -1,0 +1,24 @@
+{
+  "total_components_in_catalog": 7559,
+  "unique_canonical_components": 4368,
+  "duplicate_variants_collapsed": 3191,
+  "unique_tags": 4668,
+  "complexity_distribution": {
+    "complex": 842,
+    "advanced": 208,
+    "moderate": 1307,
+    "simple": 1412,
+    "trivial": 599
+  },
+  "tech_signals": {
+    "uses_tailwind": 3808,
+    "uses_client_directive": 2643,
+    "uses_shadcn_ui": 1651,
+    "uses_framer_motion": 1420,
+    "uses_three_js": 113
+  },
+  "use_cases_indexed": 20,
+  "design_styles_indexed": 28,
+  "tech_stacks_indexed": 23,
+  "components_with_alternatives": 4367
+}
